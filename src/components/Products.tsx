@@ -1,0 +1,46 @@
+import Reveal from './motion/Reveal.tsx'
+import SectionHeading from './SectionHeading.tsx'
+import { products } from '../data/content.ts'
+
+export default function Products() {
+  return (
+    <section id="products" className="bg-surface py-16 md:py-24">
+      <div className="container-site">
+        <SectionHeading eyebrow={products.eyebrow} title={products.title} center />
+
+        <div className="mt-12 grid items-center gap-10 lg:grid-cols-2">
+          <Reveal>
+            <img
+              src={products.collage.src}
+              alt={products.collage.alt}
+              width={800}
+              height={597}
+              loading="lazy"
+              className="w-full rounded-2xl object-cover"
+            />
+          </Reveal>
+
+          <div className="space-y-6">
+            {products.items.map((item, i) => (
+              <Reveal
+                key={item.name}
+                delay={0.1 + i * 0.1}
+                className="group rounded-2xl border border-brand-100 bg-white p-6 transition duration-200 hover:-translate-y-1 hover:shadow-lg"
+              >
+                <h3 className="font-heading text-xl font-semibold text-ink transition-colors duration-200 group-hover:text-brand-600">
+                  {item.name}
+                </h3>
+                <p className="mt-2 text-[16px] leading-relaxed text-muted">{item.text}</p>
+              </Reveal>
+            ))}
+            <Reveal delay={0.45}>
+              <a href={products.cta.href} className="btn-outline">
+                {products.cta.label}
+              </a>
+            </Reveal>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

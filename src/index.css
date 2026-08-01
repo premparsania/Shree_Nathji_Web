@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  /* Source site body: DM Sans 400, 18px / 28.8px, near-black */
+  body {
+    @apply bg-white font-sans text-[18px] leading-[1.6] text-body antialiased;
+  }
+  /* Source site headings: Onest 600, ink teal */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading font-semibold text-ink;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Source site button: Onest 500 16px, 13px 20px padding, 12px radius, teal */
+  .btn {
+    @apply inline-block rounded-btn bg-brand-600 px-5 py-[13px] font-heading text-[16px] font-medium leading-none text-white transition-colors duration-200 hover:bg-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2;
+  }
+  .btn-outline {
+    @apply inline-block rounded-btn border border-brand-600 px-5 py-[13px] font-heading text-[16px] font-medium leading-none text-brand-600 transition-colors duration-200 hover:bg-brand-600 hover:text-white;
+  }
+  /* 1300px content container (source: .e-con-inner max-width min(100%,1300px)) */
+  .container-site {
+    @apply mx-auto w-full max-w-site px-4 md:px-6;
+  }
+  /* Eyebrow label above section headings */
+  .eyebrow {
+    @apply font-heading text-[14px] font-semibold uppercase tracking-[0.12em] text-brand-600;
+  }
+  /* Section H2: Onest 600 44px/1.1 on desktop, scales down on mobile */
+  .section-title {
+    @apply mt-2 font-heading text-[30px] font-semibold leading-[1.1] text-ink md:text-[38px] lg:text-[44px];
+  }
+}
+
+/* Swiper pagination bullets in brand colors */
+.swiper-pagination-bullet {
+  background: #ffffff;
+  opacity: 0.6;
+}
+.swiper-pagination-bullet-active {
+  background: #ffffff;
+  opacity: 1;
+}
