@@ -8,8 +8,8 @@ export default function Products() {
       <div className="container-site">
         <SectionHeading eyebrow={products.eyebrow} title={products.title} center />
 
-        <div className="mt-12 grid items-center gap-10 lg:grid-cols-2">
-          <Reveal>
+        <div className="mt-12 flex justify-center items-center gap-10">
+          {/* <Reveal>
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-lg">
               <img
                 src={products.collage.src}
@@ -18,9 +18,9 @@ export default function Products() {
                 className="w-full h-[320px] sm:h-[400px] md:h-[440px] rounded-xl object-cover"
               />
             </div>
-          </Reveal>
+          </Reveal> */}
 
-          <div className="space-y-6">
+          <div className="space-y-12">
             {products.items.map((item, i) => (
               <Reveal
                 key={item.name}

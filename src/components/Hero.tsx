@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import AdiladeLogo from './AdiladeLogo.tsx'
 import { company } from '../data/content.ts'
 
 export default function Hero() {
@@ -33,13 +34,7 @@ export default function Hero() {
 
             {/* Top-Right: Brand Logo Overlay */}
             <div className="flex flex-col items-start sm:items-end">
-              <div className="flex items-center gap-1 font-heading text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-600 tracking-tight leading-none">
-                Adilade<span className="h-2 w-2 rounded-full bg-red-500 inline-block ml-0.5"></span>
-                <span className="text-xs sm:text-sm font-semibold text-brand-600 ml-0.5 border border-brand-600 rounded-full h-4 w-4 flex items-center justify-center">R</span>
-              </div>
-              <p className="font-heading text-[9px] sm:text-[10px] uppercase tracking-[0.22em] font-bold text-brand-600 mt-1">
-                S U B M E R S I B L E   W I R E S
-              </p>
+              <AdiladeLogo imgClassName="h-12 sm:h-14 md:h-16 w-auto" className="border border-brand-100/60" />
             </div>
           </div>
 

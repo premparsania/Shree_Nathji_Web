@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import Reveal from './motion/Reveal.tsx'
+import AdiladeLogo from './AdiladeLogo.tsx'
 import { company, footer } from '../data/content.ts'
 
 export default function Footer() {
@@ -17,7 +18,7 @@ export default function Footer() {
       <div className="container-site grid grid-cols-1 gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         {/* Brand */}
         <Reveal>
-          <img src={company.logoLight.src} alt={company.logoLight.alt} width={179} height={63} className="h-12 w-auto" />
+          <AdiladeLogo imgClassName="h-11 sm:h-12 w-auto" className="border border-white/10" />
           <p className="mt-4 font-heading text-[15px] font-semibold text-white">{company.legalLine}</p>
           <p className="mt-1 text-[13px] text-brand-100/80">{company.cin}</p>
         </Reveal>

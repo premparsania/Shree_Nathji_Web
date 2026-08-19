@@ -12,11 +12,11 @@ export const company = {
   phone: '+91 97261 33055',
   phoneHref: 'tel:+919726133055',
   logo: {
-    src: '/images/brand_logo_box.jpg',
+    src: '/images/adilade_brand_logo.png',
     alt: 'Adilade Submersible Winding Wire - Shreenathji Wire Tech logo',
   },
   logoLight: {
-    src: '/images/brand_logo_box.jpg',
+    src: '/images/adilade_brand_logo.png',
     alt: 'Adilade Submersible Winding Wire - Shreenathji Wire Tech logo',
   },
 }
@@ -222,7 +222,7 @@ export const goals = {
         src: '/images/brand_logo_box.jpg',
         alt: 'Shreenathji Wire Tech customer support',
       },
-      cta: { label: 'Know More', href: '#contact' },
+      // cta: { label: 'Know More', href: '#contact' },
     },
   ],
 }
