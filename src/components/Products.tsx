@@ -10,14 +10,14 @@ export default function Products() {
 
         <div className="mt-12 grid items-center gap-10 lg:grid-cols-2">
           <Reveal>
-            <img
-              src={products.collage.src}
-              alt={products.collage.alt}
-              width={800}
-              height={597}
-              loading="lazy"
-              className="w-full rounded-2xl object-cover"
-            />
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-lg">
+              <img
+                src={products.collage.src}
+                alt={products.collage.alt}
+                loading="lazy"
+                className="w-full h-[320px] sm:h-[400px] md:h-[440px] rounded-xl object-cover"
+              />
+            </div>
           </Reveal>
 
           <div className="space-y-6">

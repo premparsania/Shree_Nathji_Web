@@ -1,10 +1,10 @@
 import type { Config } from 'tailwindcss'
 
-// Design tokens extracted from the live source site (balajiwirecab.com):
-//   primary button  rgb(19, 124, 140)  → teal.600
-//   headings        rgb(6, 63, 71)     → ink
-//   body/muted text rgb(95, 116, 121)  → muted
-//   body base text  rgb(11, 10, 10)    → near-black
+// Design tokens:
+//   primary button  #024a94            → brand.600
+//   headings        #03254c            → ink
+//   body/muted text #475b73            → muted
+//   body base text  #0b0a0a            → body
 //   fonts           DM Sans (body 18/1.6) + Onest (headings, 600)
 //   container       max-width 1300px
 //   buttons         radius 12px, padding 13px 20px
@@ -14,17 +14,17 @@ export default {
     extend: {
       colors: {
         brand: {
-          50: '#eef6f7',
-          100: '#d8ebee',
-          500: '#1894a8',
-          600: '#137c8c', // primary (buttons, accents)
-          700: '#0f6374',
-          900: '#063f47', // headings / dark panels
+          50: '#eff5fb',
+          100: '#d8e6f5',
+          500: '#0d62ba',
+          600: '#024a94', // primary (buttons, accents)
+          700: '#023a75',
+          900: '#03254c', // headings / dark panels
         },
-        ink: '#063f47',
-        muted: '#5f7479',
+        ink: '#03254c',
+        muted: '#475b73',
         body: '#0b0a0a',
-        surface: '#f2f7f8',
+        surface: '#f0f5fa',
       },
       fontFamily: {
         sans: ['"DM Sans"', 'sans-serif'],

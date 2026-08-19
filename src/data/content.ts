@@ -1,13 +1,10 @@
 // ---------------------------------------------------------------------------
 // SITE CONTENT — single source of truth for all copy and image slots.
-// Structure/section order mirrors Nathjiwirecab.com. Marketing paragraphs are
-// original paraphrases (not copied verbatim); swap in the company's real copy
-// and photography if you own the rights to them.
 // ---------------------------------------------------------------------------
 
 export const company = {
   name: 'Shree Nathji Wirecab Pvt. Ltd.',
-  legalLine: 'SHREE NATHJI WIRECAB PVT LTD',
+  legalLine: 'SHREENATHJI WIRE TECH',
   cin: 'CIN – U27320GJ2025PTC164765',
   address:
     'Plot No. G-103, GIDC Metoda, 2nd Gate Metoda, T. Lodhika, Rajkot - 360021, Gujarat, India',
@@ -15,12 +12,12 @@ export const company = {
   phone: '+91 97261 33055',
   phoneHref: 'tel:+919726133055',
   logo: {
-    src: 'https://placehold.co/179x63/137c8c/ffffff?text=NATHJI+WIRECAB',
-    alt: 'Shree Nathji Wirecab logo',
+    src: '/images/brand_logo_box.jpg',
+    alt: 'Adilade Submersible Winding Wire - Shreenathji Wire Tech logo',
   },
   logoLight: {
-    src: 'https://placehold.co/179x63/ffffff/063f47?text=NATHJI+WIRECAB',
-    alt: 'Shree Nathji Wirecab logo',
+    src: '/images/brand_logo_box.jpg',
+    alt: 'Adilade Submersible Winding Wire - Shreenathji Wire Tech logo',
   },
 }
 
@@ -29,6 +26,7 @@ export const navLinks = [
   { label: 'About Us', href: '#about' },
   { label: 'Quality', href: '#features' },
   { label: 'Products', href: '#products' },
+  { label: 'Career', href: '#career' },
   { label: 'Blog', href: '#blog' },
 ]
 
@@ -40,18 +38,8 @@ export const hero = {
       text: 'Precision-built winding wires engineered for submersible motors that run longer and cooler.',
       cta: { label: 'Get Quotation', href: '#estimate' },
       image: {
-        src: 'https://placehold.co/1920x820/063f47/f2f7f8?text=Hero+Slide+1+%E2%80%94+Winding+Wire+Plant',
-        alt: 'Submersible winding wire manufacturing line',
-      },
-    },
-    {
-      eyebrow: 'Made in Rajkot, Gujarat',
-      title: 'Complete Winding Wire Solutions for Submersible Motors',
-      text: 'A full range of poly-wrapped and PVC insulated winding wires, tested batch by batch.',
-      cta: { label: 'Our Products', href: '#products' },
-      image: {
-        src: 'https://placehold.co/1920x820/0f6374/f2f7f8?text=Hero+Slide+2+%E2%80%94+Copper+Wire+Spools',
-        alt: 'Copper winding wire spools in the warehouse',
+        src: '/images/hero_farmer.jpg',
+        alt: 'Submersible winding wire agricultural motor application',
       },
     },
   ],
@@ -59,15 +47,15 @@ export const hero = {
 
 export const about = {
   eyebrow: 'ABOUT US',
-  title: 'Complete Winding wire solutions for Submersible Motors',
+  title: 'Complete Winding Wire Solutions for Submersible Motors',
   badge: {
     value: '25+',
     label: 'Years Of Experience',
     text: 'Trusted manufacturer of premium submersible winding copper wires backed by decades of hands-on industry expertise.',
   },
   paragraphs: [
-    'We manufacture submersible winding wires that pair high-conductivity copper with tough, water-resistant insulation, so rewinders and OEMs get dependable performance in every coil.',
-    'From raw copper rod to the finished spool, every stage runs under one roof with strict in-process checks.',
+    'Shreenathji Wire Tech manufactures premium Adilade submersible winding wires that pair high-conductivity copper with tough, water-resistant insulation.',
+    'From our state-of-the-art facility at GIDC Metoda, Rajkot, Gujarat, every spool undergoes multi-stage dielectric and conductivity testing.',
   ],
   boxes: [
     {
@@ -75,42 +63,79 @@ export const about = {
       text: 'Every batch is tested for conductivity, insulation strength and dimensional accuracy before dispatch.',
     },
     {
-      title: '24/7 Our Support',
+      title: '24/7 Support',
       text: 'Our technical team is available round the clock to help you pick the right wire for the job.',
     },
   ],
   cta: { label: 'Contact Us', href: '#contact' },
   images: [
     {
-      src: 'https://placehold.co/573x240/d8ebee/063f47?text=Factory+Floor+(573%C3%97240)',
-      alt: 'Winding wire factory floor',
+      src: '/images/manufacturer_panel.jpg',
+      alt: 'Shreenathji Wire Tech GIDC Metoda Rajkot manufacturer specification panel',
     },
     {
-      src: 'https://placehold.co/214x256/137c8c/ffffff?text=Detail+(214%C3%97256)',
-      alt: 'Close-up of copper winding wire',
+      src: '/images/wire_coil_detail.jpg',
+      alt: 'Adilade submersible winding wire for pump motors coil detail',
     },
+  ],
+}
+
+export const manufacturing = {
+  eyebrow: 'MANUFACTURING EXCELLENCE',
+  title: 'State-of-the-Art Production Facility at GIDC Metoda',
+  subtitle: 'Observe our high-speed automated wire winding lines and multi-stage quality control in action.',
+  video: {
+    src: '/images/product_video.mp4',
+    alt: 'Shreenathji Wire Tech submersible wire manufacturing process video',
+    caption: 'Live High-Speed Winding Plant Floor',
+  },
+  facilities: [
+    {
+      title: 'Automated Multi-Spool Winding Line',
+      subtitle: 'Precision Tension Control',
+      text: 'High-speed automated machinery ensuring uniform wire tension and zero elongation stress across every spool.',
+      image: {
+        src: '/images/new_wire_asset_1.jpg',
+        alt: 'Submersible wire manufacturing plant floor with multi-spool winding lines',
+      },
+    },
+    {
+      title: 'Precision Machinery & Quality Floor',
+      subtitle: 'In-House Wire Drawing',
+      text: 'Heavy-duty winding frames configured for electrolytic copper wire drawing and continuous poly-insulation wrapping.',
+      image: {
+        src: '/images/new_wire_asset_2.jpg',
+        alt: 'Submersible wire precision winding machinery and equipment line',
+      },
+    },
+  ],
+  stats: [
+    { label: 'Annual Capacity', value: '5,000+ MT' },
+    { label: 'Dielectric Testing', value: '100% Spark Tested' },
+    { label: 'Spool Precision', value: '±0.002 mm Tolerance' },
+    { label: 'Plant Facility', value: 'GIDC Metoda, Rajkot' },
   ],
 }
 
 export const products = {
   eyebrow: 'OUR PRODUCTS',
-  title: 'Complete winding wiring solutions for Submersible Motor',
+  title: 'Complete Winding Wire Solutions for Submersible Motors',
   collage: {
-    src: 'https://placehold.co/800x597/eef6f7/063f47?text=Product+Range+Collage+(800%C3%97597)',
-    alt: 'Range of submersible winding wire products',
+    src: '/images/packaging_full.jpg',
+    alt: 'Adilade Submersible Winding Wire packaging box and spools range',
   },
   items: [
     {
-      name: 'Poly Wrapped Submersible Winding Wire',
-      text: 'Polyester film wrapped copper wire for continuous submersion duty.',
+      name: 'Adilade Poly-Wrapped Submersible Winding Wire',
+      text: 'Multi-layer polyester and polypropylene film wrapped electrolytic copper wire designed for continuous submersion duty.',
     },
     {
-      name: 'PVC Insulated Winding Wire',
-      text: 'Soft-annealed copper with high-grade PVC insulation for easy winding.',
+      name: 'PVC Insulated Submersible Motor Wire',
+      text: 'High dielectric strength soft-annealed copper with premium PVC compound insulation for easy winding and thermal resistance.',
     },
     {
-      name: 'Bare Copper Wire',
-      text: 'Electrolytic-grade bare copper drawn to tight tolerances.',
+      name: 'Submersible Pump Motor Stator Winding Coils',
+      text: 'Precision gauge drawn copper winding wire custom-spooled for agricultural and industrial pump motors.',
     },
   ],
   cta: { label: 'Our Products', href: '#products' },
@@ -135,7 +160,7 @@ export const commitment = {
     {
       icon: 'truck',
       title: 'On-Time Delivery',
-      text: 'Dependable dispatch schedules across India.',
+      text: 'Dependable dispatch schedules across India from our Metoda, Rajkot facility.',
     },
     {
       icon: 'headset',
@@ -149,14 +174,14 @@ export const features = {
   eyebrow: 'OUR FEATURES',
   title: 'Features that define our quality and reliability',
   image: {
-    src: 'https://placehold.co/1909x1041/063f47/f2f7f8?text=Feature+Panorama+(1909%C3%971041)',
-    alt: 'Panoramic view of the manufacturing facility',
+    src: '/images/brand_logo_box.jpg',
+    alt: 'Adilade Submersible Winding Wire official branded box',
   },
   points: [
-    'Electrolytic-grade copper, in-house wire drawing',
-    'Water-resistant insulation for continuous submersion',
-    'Batch-wise conductivity and dielectric testing',
-    'Consistent diameter tolerance on every spool',
+    'Electrolytic-grade high-conductivity copper, in-house wire drawing',
+    'Tough water-resistant insulation for continuous submersion in deep wells',
+    'Batch-wise conductivity, elongation, and high-voltage spark testing',
+    'Consistent diameter tolerance on every spool with branded protective packaging',
   ],
 }
 
@@ -170,32 +195,32 @@ export const goals = {
       title: 'Commitment To Innovation',
       text: 'Continuous investment in machinery and materials that raise the bar.',
       image: {
-        src: 'https://placehold.co/284x274/d8ebee/063f47?text=Innovation',
-        alt: 'Modern wire drawing machinery',
+        src: '/images/wire_coil_detail.jpg',
+        alt: 'Adilade submersible motor winding wire coil detail',
       },
     },
     {
       title: 'Customer-Centric Focus',
-      text: 'Products and support shaped around what rewinders actually need.',
+      text: 'Products and support shaped around what rewinders and motor manufacturers actually need.',
       image: {
-        src: 'https://placehold.co/284x303/eef6f7/063f47?text=Customers',
-        alt: 'Team assisting a customer',
+        src: '/images/wire_coils.jpg',
+        alt: 'Submersible wire spools and coils',
       },
     },
     {
       title: 'Sustainable Manufacturing',
       text: 'Cleaner processes and recyclable materials wherever possible.',
       image: {
-        src: 'https://placehold.co/284x341/d8ebee/063f47?text=Sustainability',
-        alt: 'Eco-friendly production line',
+        src: '/images/packaging_full.jpg',
+        alt: 'Adilade branded eco-friendly packaging box',
       },
     },
     {
       title: 'Call Us 24/7',
-      text: 'A real person on the line whenever you need help.',
+      text: 'A real person on the line whenever you need help with wire specifications.',
       image: {
-        src: 'https://placehold.co/284x308/137c8c/ffffff?text=24%2F7+Support',
-        alt: 'Support engineer on a call',
+        src: '/images/brand_logo_box.jpg',
+        alt: 'Shreenathji Wire Tech customer support',
       },
       cta: { label: 'Know More', href: '#contact' },
     },
@@ -203,18 +228,18 @@ export const goals = {
 }
 
 export const estimate = {
-  eyebrow: 'GET A ESTIMATE',
+  eyebrow: 'GET AN ESTIMATE',
   title: 'Hassle-free winding wire estimates just a click away',
-  text: 'Tell us the size, insulation and quantity you need and our team will send a detailed quotation — usually within one working day.',
+  text: 'Tell us the wire size, insulation type and quantity you need and our technical sales team will send a detailed itemised quotation.',
   bullets: [
-    'Response within 24 hours',
-    'Transparent, itemised pricing',
-    'Technical guidance included',
+    'Direct factory quotation within 24 hours',
+    'Transparent itemised pricing based on current copper rates',
+    'Technical guidance on wire gauge selection included',
   ],
   cta: { label: 'Get Quotation', href: '#contact' },
   image: {
-    src: 'https://placehold.co/466x593/eef6f7/063f47?text=Estimate+(466%C3%97593)',
-    alt: 'Engineer preparing a winding wire quotation',
+    src: '/images/brand_logo_box.jpg',
+    alt: 'Adilade Submersible Winding Wire branded quotation box',
   },
 }
 
@@ -224,29 +249,29 @@ export const blog = {
   posts: [
     {
       title: 'How to Choose the Best Submersible Winding Wires for Agricultural Motors',
-      excerpt: 'What to look for in insulation, conductivity and sizing before you buy.',
+      excerpt: 'What to look for in insulation dielectric strength, copper conductivity and sizing before you buy.',
       href: '#blog',
       image: {
-        src: 'https://placehold.co/388x272/d8ebee/063f47?text=Blog+1+(388%C3%97272)',
-        alt: 'Agricultural submersible pump installation',
+        src: '/images/wire_coil_detail.jpg',
+        alt: 'Agricultural submersible pump winding wire installation',
       },
     },
     {
-      title: 'Submersible winding wire manufacturer in Rajkot',
-      excerpt: 'Why Rajkot has become a hub for submersible motor components.',
+      title: 'Submersible Winding Wire Manufacturer in Rajkot (GIDC Metoda)',
+      excerpt: 'Why Rajkot has become the manufacturing hub for premium submersible motor components.',
       href: '#blog',
       image: {
-        src: 'https://placehold.co/388x272/eef6f7/063f47?text=Blog+2+(388%C3%97272)',
-        alt: 'Rajkot manufacturing facility',
+        src: '/images/manufacturer_panel.jpg',
+        alt: 'Shreenathji Wire Tech manufacturing facility in Metoda Rajkot',
       },
     },
     {
-      title: 'PARMI – Trusted Submersible Winding Wires Manufacturer in India',
-      excerpt: 'A look at the PARMI product line and what sets it apart.',
+      title: 'Adilade – Premium Submersible Winding Wires by Shreenathji Wire Tech',
+      excerpt: 'A deep dive into the Adilade product range and what sets its poly insulation apart.',
       href: '#blog',
       image: {
-        src: 'https://placehold.co/388x272/d8ebee/063f47?text=Blog+3+(388%C3%97272)',
-        alt: 'PARMI branded winding wire spools',
+        src: '/images/packaging_full.jpg',
+        alt: 'Adilade branded submersible winding wire packaging box',
       },
     },
   ],
@@ -263,8 +288,8 @@ export const footer = {
   ],
   contactTitle: 'Contact Us',
   newsletterTitle: 'Get In Touch',
-  newsletterText: 'Sign up for alerts, our latest blogs, thoughts, and insights',
+  newsletterText: 'Sign up for alerts, product catalogues, and winding wire insights',
   newsletterPlaceholder: 'Your email address',
   newsletterButton: 'Subscribe',
-  copyright: 'Copyright © 2025 All Rights Reserved.',
+  copyright: 'Copyright © 2026 Shree Nathji Wirecab Pvt. Ltd. All Rights Reserved.',
 }

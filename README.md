@@ -29,9 +29,9 @@ npm run build    # type-checks then builds to dist/
 
 | Token | Value |
 |---|---|
-| Primary (buttons) | `#137c8c` |
-| Headings / dark panels | `#063f47` |
-| Muted text | `#5f7479` |
+| Primary (buttons) | `#024a94` |
+| Headings / dark panels | `#03254c` |
+| Muted text | `#475b73` |
 | Body text | `#0b0a0a` (18px / 1.6) |
 | Body font | DM Sans 400/500/700/800 |
 | Heading font | Onest 500/600/700 (H2 44px/1.1 desktop) |

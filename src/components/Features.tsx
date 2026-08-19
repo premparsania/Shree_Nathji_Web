@@ -8,15 +8,13 @@ export default function Features() {
       <div className="container-site">
         <SectionHeading eyebrow={features.eyebrow} title={features.title} center />
 
-        {/* Full-width facility panorama (1909×1041 on source, shown ~940×430) */}
-        <Reveal delay={0.15} className="mt-12 overflow-hidden rounded-2xl">
+        {/* Branded Box Banner */}
+        <Reveal delay={0.15} className="mt-12 overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-lg">
           <img
             src={features.image.src}
             alt={features.image.alt}
-            width={1909}
-            height={1041}
             loading="lazy"
-            className="aspect-[1909/1041] w-full object-cover transition-transform duration-500 ease-out-quad hover:scale-[1.03]"
+            className="h-[280px] sm:h-[380px] md:h-[440px] w-full rounded-xl object-cover transition-transform duration-500 ease-out-quad hover:scale-[1.02]"
           />
         </Reveal>
 
@@ -26,7 +24,7 @@ export default function Features() {
               as="li"
               key={point}
               delay={0.1 * i}
-              className="flex items-start gap-3 rounded-xl bg-white p-5 text-[16px] text-ink"
+              className="flex items-start gap-3 rounded-xl bg-white p-5 text-[16px] text-ink shadow-sm border border-slate-100"
             >
               <svg viewBox="0 0 20 20" fill="currentColor" className="mt-0.5 h-5 w-5 shrink-0 text-brand-600" aria-hidden="true">
                 <path

@@ -1,7 +1,6 @@
 import Reveal from './motion/Reveal.tsx'
 import { estimate, company } from '../data/content.ts'
 
-// "Get a estimate" CTA band — image + text split on the source site.
 export default function Estimate() {
   return (
     <section id="estimate" className="bg-ink py-16 text-white md:py-24">
@@ -17,7 +16,7 @@ export default function Estimate() {
           >
             {estimate.title}
           </Reveal>
-          <Reveal as="p" delay={0.2} className="mt-5 max-w-xl text-brand-100">
+          <Reveal as="p" delay={0.2} className="mt-5 max-w-xl text-brand-100 leading-relaxed">
             {estimate.text}
           </Reveal>
 
@@ -37,7 +36,7 @@ export default function Estimate() {
           </ul>
 
           <Reveal delay={0.5} className="mt-8 flex flex-wrap items-center gap-5">
-            <a href={`mailto:${company.email}`} className="btn !bg-brand-600 hover:!bg-brand-500">
+            <a href={`mailto:${company.email}`} className="btn !bg-brand-600 hover:!bg-brand-500 shadow-lg">
               {estimate.cta.label}
             </a>
             <a href={company.phoneHref} className="font-heading text-lg font-semibold text-white transition hover:text-brand-100">
@@ -46,15 +45,15 @@ export default function Estimate() {
           </Reveal>
         </div>
 
-        <Reveal delay={0.2} className="mx-auto w-full max-w-[466px]">
-          <img
-            src={estimate.image.src}
-            alt={estimate.image.alt}
-            width={466}
-            height={593}
-            loading="lazy"
-            className="w-full rounded-2xl object-cover"
-          />
+        <Reveal delay={0.2} className="mx-auto w-full max-w-[480px]">
+          <div className="overflow-hidden rounded-2xl border-2 border-white/20 bg-white/10 p-2 shadow-2xl backdrop-blur-sm">
+            <img
+              src={estimate.image.src}
+              alt={estimate.image.alt}
+              loading="lazy"
+              className="h-[320px] sm:h-[380px] w-full rounded-xl object-cover"
+            />
+          </div>
         </Reveal>
       </div>
     </section>

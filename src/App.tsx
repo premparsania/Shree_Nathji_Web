@@ -1,7 +1,9 @@
 import Header from './components/Header.tsx'
 import Hero from './components/Hero.tsx'
 import About from './components/About.tsx'
+import ManufacturingShowcase from './components/ManufacturingShowcase.tsx'
 import Products from './components/Products.tsx'
+import PackagingShowcase from './components/PackagingShowcase.tsx'
 import Commitment from './components/Commitment.tsx'
 import Features from './components/Features.tsx'
 import Goals from './components/Goals.tsx'
@@ -9,7 +11,6 @@ import Estimate from './components/Estimate.tsx'
 import Blog from './components/Blog.tsx'
 import Footer from './components/Footer.tsx'
 
-// Section order mirrors the source homepage top-to-bottom.
 export default function App() {
   return (
     <>
@@ -23,7 +24,9 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <ManufacturingShowcase />
         <Products />
+        <PackagingShowcase />
         <Commitment />
         <Features />
         <Goals />
