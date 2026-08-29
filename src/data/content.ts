@@ -3,21 +3,21 @@
 // ---------------------------------------------------------------------------
 
 export const company = {
-  name: 'Shree Nathji Wirecab Pvt. Ltd.',
-  legalLine: 'SHREENATHJI WIRE TECH',
+  name: 'SHREENATHJI WIRETECH',
+  legalLine: 'SHREENATHJI WIRETECH',
   cin: 'CIN – U27320GJ2025PTC164765',
   address:
-    'Plot No. G-103, GIDC Metoda, 2nd Gate Metoda, T. Lodhika, Rajkot - 360021, Gujarat, India',
-  email: 'info@nathjiwirecab.com',
-  phone: '+91 97261 33055',
-  phoneHref: 'tel:+919726133055',
+    'Plot No. G505, Shed No. 4B-02, GIDC Lodhika, Kishan Gate Road, Metoda, Adishiv Complex, Kalawad',
+  email: 'vinkalmakadiya@gmail.com',
+  phone: '+91 99251 51852',
+  phoneHref: 'tel:+919925151852',
   logo: {
     src: '/images/adilade_brand_logo.png',
-    alt: 'Adilade Submersible Winding Wire - Shreenathji Wire Tech logo',
+    alt: 'Adilade Submersible Winding Wire - SHREENATHJI WIRETECH logo',
   },
   logoLight: {
     src: '/images/adilade_brand_logo.png',
-    alt: 'Adilade Submersible Winding Wire - Shreenathji Wire Tech logo',
+    alt: 'Adilade Submersible Winding Wire - SHREENATHJI WIRETECH logo',
   },
 }
 
@@ -33,7 +33,7 @@ export const navLinks = [
 export const hero = {
   slides: [
     {
-      eyebrow: 'Shree Nathji Wirecab',
+      eyebrow: 'SHREENATHJI WIRETECH',
       title: 'For Top Quality Submersible Winding Wires',
       text: 'Precision-built winding wires engineered for submersible motors that run longer and cooler.',
       cta: { label: 'Get Quotation', href: '#estimate' },
@@ -49,13 +49,13 @@ export const about = {
   eyebrow: 'ABOUT US',
   title: 'Complete Winding Wire Solutions for Submersible Motors',
   badge: {
-    value: '25+',
+    value: '15+',
     label: 'Years Of Experience',
-    text: 'Trusted manufacturer of premium submersible winding copper wires backed by decades of hands-on industry expertise.',
+    text: 'Trusted manufacturer of premium submersible winding copper wires backed by 15+ years of hands-on industry expertise.',
   },
   paragraphs: [
-    'Shreenathji Wire Tech manufactures premium Adilade submersible winding wires that pair high-conductivity copper with tough, water-resistant insulation.',
-    'From our state-of-the-art facility at GIDC Metoda, Rajkot, Gujarat, every spool undergoes multi-stage dielectric and conductivity testing.',
+    'SHREENATHJI WIRETECH manufactures premium Adilade submersible winding wires that pair high-conductivity copper with tough, water-resistant insulation.',
+    'From our state-of-the-art facility at GIDC Lodhika, Metoda, every spool undergoes multi-stage dielectric and conductivity testing.',
   ],
   boxes: [
     {
@@ -291,5 +291,5 @@ export const footer = {
   newsletterText: 'Sign up for alerts, product catalogues, and winding wire insights',
   newsletterPlaceholder: 'Your email address',
   newsletterButton: 'Subscribe',
-  copyright: 'Copyright © 2026 Shree Nathji Wirecab Pvt. Ltd. All Rights Reserved.',
+  copyright: 'Copyright © 2026 SHREENATHJI WIRETECH. All Rights Reserved.',
 }

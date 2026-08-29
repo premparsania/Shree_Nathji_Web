@@ -28,7 +28,7 @@ export default function Hero() {
                 FROM THE HOUSE OF
               </p>
               <h2 className="font-heading text-sm sm:text-base md:text-lg font-bold tracking-tight text-slate-900 uppercase mt-0.5">
-                SHREE NATHJI WIRECAB PVT. LTD.
+                SHREENATHJI WIRETECH
               </h2>
             </div>
 
